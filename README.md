@@ -18,12 +18,14 @@ Languages and tools I've used:
 
 ## Projects
 
-Selected projects coming soon.
+## Projects
 
-<!-- Add projects here: project name, link, and a short description. -->
+### [Robot Maze Game](https://github.com/Shahabbudin/Robot-Maze-Game)
+
+A robot maze game built with Processing as a class project. Navigate using arrow keys, avoid walls, and reach the exit. Includes collision detection, win/lose screens, and restart controls.
 
 ## Contact
 
 Contact links coming soon.
 
-<!-- Add your preferred email, website, or social links here. -->
+
