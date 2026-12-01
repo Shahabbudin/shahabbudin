@@ -16,8 +16,7 @@ Languages and tools I've used:
 - **Development environment:** RStudio
 - **Mapping:** GIS mapping
 
-## Projects
-
+  
 ## Projects
 
 ### [Robot Maze Game](https://github.com/Shahabbudin/Robot-Maze-Game)
