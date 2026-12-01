@@ -1,82 +1,53 @@
- <div align="center">
+<div align="center">
 
-# Hi, I'm Shahabbudin Niazi 👋
+![Shahab | Software Engineering and Data Visualization](./github-banner.png)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering;Data+Visualization" alt="Typing SVG" />
-
-📍 Seattle, Washington, USA
+[![Repositories](https://img.shields.io/badge/Repositories-18263b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahabbudin?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-18263b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahabbudin)
 
 </div>
 
----
+## 01 / About me
 
-## 👨‍💻 About Me
+```yaml
+name: Shahab
+location: Seattle, WA
+focus:
+  - Software engineering
+  - Data visualization
+  - Data analytics
+status: Learning and building
+```
 
-- 🎓 University student
-- 💻 Interested in Software Engineering
-- 📊 Passionate about Data Visualization and Analytics
-- 🌱 Continuously learning new technologies
-- 🚀 Building my technical portfolio
-- 🤝 Open to internships and collaborations
+I'm a university student interested in building software and turning data into clear, useful visualizations.
 
----
+## 02 / Technologies
 
-## 🛠️ Technologies & Tools
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Data Analytics & Visualization
-
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<!-- Add badges for languages and tools you actually use. -->
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
----
+## 03 / Project interests
 
-## 🚀 Featured Projects
+| Area | Focus |
+| :--- | :--- |
+| Software engineering | Building practical applications |
+| Data visualization | Interactive charts and dashboards |
+| Data analytics | Exploring and communicating insights |
 
-| Project | Description | Status |
-|---|---|---|
-| Data Visualization | Interactive dashboards and visual analysis | Planned |
-| Data Analytics | Data cleaning and exploratory analysis | Planned |
-| Software Development | Programming and software projects | Planned |
-| GIS Mapping | Spatial analysis and geographic visualization | Planned |
+[Explore my repositories](https://github.com/shahabbudin?tab=repositories)
 
----
+## 04 / GitHub activity
 
-## 📈 Current Goals
+[![Contribution activity](https://ghchart.rshah.org/58a6ff/shahabbudin)](https://github.com/shahabbudin)
 
-- Strengthen my programming skills
-- Build real-world software projects
-- Develop interactive data dashboards
-- Contribute to open-source projects
-- Build a professional technical portfolio
+## 05 / Connect
 
----
+Open to internships, collaborations and learning opportunities.
 
-## 📫 Connect With Me
-
-Open to internships, professional opportunities, and collaborations.
-
----
+<!-- Add your LinkedIn and portfolio links here when ready. -->
 
 <div align="center">
 
-### Thanks for visiting my profile!
-
-⭐ Explore my repositories and follow my journey.
+**Always learning. Always building.**
 
 </div>
