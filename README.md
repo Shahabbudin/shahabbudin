@@ -9,7 +9,12 @@ Aspiring software engineer interested in data visualization and turning data int
 
 ## Skills
 
-Coming soon — I'll share skills here alongside projects that demonstrate them.
+Languages and tools I've used:
+
+- **Programming:** Processing, Python, Java, R
+- **Data visualization:** Tableau
+- **Development environment:** RStudio
+- **Mapping:** GIS mapping
 
 ## Projects
 
